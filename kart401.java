@@ -4,4 +4,3 @@ Tv
 AC
 lockers
 Inverters
-phones
