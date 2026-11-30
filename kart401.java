@@ -1,0 +1,2 @@
+Fridges
+washing machine
